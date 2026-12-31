@@ -1,0 +1,89 @@
+import Image from "next/image";
+import LiveFireworks from "./LiveFireworks";
+
+const socials = [
+  { name: "YouTube", className: "youtube", url: "https://www.youtube.com/@Kichir.Michir-c8d" },
+  { name: "Instagram", className: "instagram", url: "https://www.instagram.com/kichirmichir__/" },
+  { name: "Facebook", className: "facebook", url: "https://www.facebook.com/people/Kichir-Michir/61597787726640/" },
+  { name: "LinkedIn", className: "linkedin", url: "https://www.linkedin.com/company/kichir-michir" }
+];
+
+function SocialIcon({ type }) {
+  return (
+    <span className={"social-icon " + type} aria-hidden="true">
+      {type === "youtube" && <span className="yt-play" />}
+      {type === "instagram" && <span className="ig-camera" />}
+      {type === "facebook" && <span className="fb-letter">f</span>}
+      {type === "linkedin" && <span className="in-letter">in</span>}
+    </span>
+  );
+}
+
+function MotionControl() {
+  return (
+    <label className="motion-control" title="Pause or resume fireworks">
+      <input id="pause-motion" type="checkbox" aria-label="Pause fireworks" />
+      <span className="motion-icon" aria-hidden="true" />
+      <span className="motion-label" aria-hidden="true">
+        <span className="motion-running">Pause fireworks</span>
+        <span className="motion-paused">Play fireworks</span>
+      </span>
+    </label>
+  );
+}
+
+export default function Home() {
+  return (
+    <div className="site">
+      <header className="header">
+        <a className="brand" href="/" aria-label="Kichir Michir home">
+          <span className="brand-image"><Image src="/logo.webp" alt="" width={72} height={72} priority /></span>
+          <span className="brand-name">
+            <span>Kichir <b>Michir</b></span>
+            <small lang="bn">কিচিরমিচির</small>
+          </span>
+        </a>
+        <MotionControl />
+      </header>
+      <main className="hero" aria-labelledby="hero-title">
+        <div className="world" aria-hidden="true">
+          <picture className="hero-picture">
+            <source media="(max-width: 760px)" srcSet="/new-year-mobile.webp" />
+            <img src="/new-year.webp" alt="" fetchPriority="high" className="hero-image" />
+          </picture>
+          <div className="atmosphere"/>
+          <div className="sky"><LiveFireworks /></div>
+        </div>
+        <div className="hero-inner">
+          <div className="hero-copy">
+            <div className="opening"><span className="opening-star" aria-hidden="true">✦</span> COMING SOON · 2027 <span className="opening-line" aria-hidden="true"/></div>
+            <h1 id="hero-title">Happy <span>New Year!</span></h1>
+            <p className="intro">We’re coming soon with lots of stories to tell!</p>
+            <div lang="bn" className="bengali">
+              <h2>শুভ নববর্ষ!</h2>
+              <p>আমরা শীঘ্রই আসছি আপনাদের অনেক গল্প শোনাতে।</p>
+            </div>
+            <div className="actions">
+              <a className="primary-action" href={socials[0].url} target="_blank" rel="noopener noreferrer"><SocialIcon type="youtube" /> <span>Join us on YouTube</span><span className="right-arrow" aria-hidden="true"/></a>
+
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer className="footer" id="socials">
+        <div className="social-group">
+          <span className="follow-label">Follow the fun</span>
+          <nav className="socials" aria-label="Find us on social media">
+            {socials.map(social => (
+              <a className={"social-link " + social.className} key={social.name} href={social.url} target="_blank" rel="noopener noreferrer" title={social.name}>
+                <SocialIcon type={social.className} /><span>{social.name}</span>
+              </a>
+            ))}
+          </nav>
+        </div>
+        <span className="footer-love">Made with <span aria-label="love">♥</span> in Bangladesh.</span>
+        <small>© 2027 Kichir Michir</small>
+      </footer>
+    </div>
+  );
+}
