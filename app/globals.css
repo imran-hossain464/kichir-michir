@@ -20,7 +20,8 @@ button:disabled{opacity:.55;cursor:default;transform:none}
 .brand:hover .brand-image{transform:rotate(3deg)}
 .brand-image img{width:100%;height:100%;display:block;border-radius:15px;object-fit:contain}
 .brand-name{display:flex;flex-direction:column;gap:5px;font-weight:900;font-size:23px;letter-spacing:-.035em;line-height:1}
-.brand-name b{color:#ffd997}
+.brand-name > span{color:#55baff}
+.brand-name b{color:#ff9438}
 .brand-name small{font-size:12px;color:#dad7e4;font-weight:400;letter-spacing:0}
 .motion-control{position:relative;display:flex;gap:10px;align-items:center;padding:11px 15px;color:#f0e7d7;border:1px solid #ffffff3a;border-radius:24px;background:#17162a73;font-size:13px;font-weight:700;cursor:pointer;transition:background .2s}
 .motion-control:hover{background:#47394d}
@@ -46,11 +47,11 @@ button:disabled{opacity:.55;cursor:default;transform:none}
 .opening{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.19em;margin:0 0 22px}
 .opening-star{font-size:26px;line-height:1;color:#ffdb9b;text-shadow:0 0 20px #f8b85a70}
 .opening-line{height:1px;background:#e5c28c66;width:55px}
-h1{font-family:Fraunces,Georgia,serif;font-size:clamp(68px,7.5vw,122px);font-weight:700;letter-spacing:-.062em;line-height:.93;margin:0;color:#fff0d3;text-shadow:0 4px 1px #19132b77,0 7px 28px #121123a0}
-h1 span{display:block;color:#ffcf85;white-space:nowrap;font-size:.87em;letter-spacing:-.065em;padding-bottom:.08em}
+#hero-title{width:min(100%,32vw,520px);margin:0}
+#hero-title img{display:block;width:100%;height:auto}
 .intro{text-shadow:0 2px 12px #12112390;font-size:clamp(19px,1.9vw,27px);line-height:1.36;font-weight:700;max-width:415px;color:#f2e6d8;margin:18px 0 26px;letter-spacing:-.018em}
 .bengali{position:relative;border-left:2px solid #edb9838a;padding:0 0 0 17px;margin:0 0 31px;max-width:420px}
-.bengali h2{font-size:clamp(23px,2.1vw,31px);line-height:1.5;letter-spacing:0;margin:0;color:#a9e3c6;font-weight:700}
+.bengali h2{font-size:clamp(23px,2.1vw,31px);line-height:1.5;letter-spacing:0;margin:0;color:#55baff;font-weight:700}
 .bengali p{font-size:clamp(14px,1.25vw,17px);color:#e7deee;line-height:1.85;margin:3px 0 0}
 .actions{display:flex;gap:15px;flex-wrap:wrap;align-items:center}
 .primary-action{display:inline-flex;gap:11px;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap;font-size:15px;font-weight:800;min-height:57px;transition:transform .2s,background .2s,box-shadow .2s}
@@ -80,13 +81,13 @@ h1 span{display:block;color:#ffcf85;white-space:nowrap;font-size:.87em;letter-sp
 .fb-letter{font-family:Arial,sans-serif;font-size:19px;font-weight:bold;color:#80b4ff;line-height:1}
 .in-letter{font-family:Arial,sans-serif;font-size:12px;font-weight:bold;color:#17152b;background:#88d2ee;border-radius:2px;padding:1px 2px}
 .footer-love,.footer small{white-space:nowrap;font-size:11px}
+.footer-love svg{display:inline-block;vertical-align:middle}
 .footer-love span{color:#ff9f9d}
 .footer small{color:#bdb5c5}
 
 @media(max-width:1050px){
  :root{--inset:clamp(26px,4.5vw,58px)}
  .hero-copy{max-width:56%}
- h1{font-size:clamp(64px,8.6vw,90px)}
  .hero-image{object-position:right 55%}
  .social-link{padding:8px}
  .social-link>span:last-child{display:none}
@@ -107,8 +108,7 @@ h1 span{display:block;color:#ffcf85;white-space:nowrap;font-size:.87em;letter-sp
  .opening{justify-content:center;margin-bottom:13px;font-size:11px}
  .opening-star{font-size:20px}
  .opening-line{width:25px}
- h1{font-size:clamp(65px,12.4vw,100px);letter-spacing:-.065em;line-height:.95}
- h1 span{font-size:.92em}
+ #hero-title{width:min(100%,88vw,400px);margin-inline:auto}
  .intro{font-size:19px;max-width:340px;margin:14px auto 20px}
  .bengali{border:0;padding:0;margin:0 auto 22px;max-width:355px}
  .bengali h2{font-size:24px;line-height:1.4}
@@ -137,7 +137,6 @@ h1 span{display:block;color:#ffcf85;white-space:nowrap;font-size:.87em;letter-sp
  .brand-name{font-size:18px}
  .brand-image{width:47px;height:47px}
  .hero-inner{padding-top:108px}
- h1{font-size:59px}
  .actions{gap:9px}
  .primary-action{font-size:12px;padding:9px 10px}
  .primary-action{gap:6px}

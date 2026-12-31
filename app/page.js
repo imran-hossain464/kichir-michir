@@ -1,4 +1,5 @@
 import Image from "next/image";
+import greeting from "./happy-new-year.png";
 import LiveFireworks from "./LiveFireworks";
 
 const socials = [
@@ -57,7 +58,14 @@ export default function Home() {
         <div className="hero-inner">
           <div className="hero-copy">
             <div className="opening"><span className="opening-star" aria-hidden="true">✦</span> COMING SOON · 2027 <span className="opening-line" aria-hidden="true"/></div>
-            <h1 id="hero-title">Happy <span>New Year!</span></h1>
+            <h1 id="hero-title">
+              <Image
+                src={greeting}
+                alt="Happy New Year!"
+                sizes="(max-width: 980px) min(88vw, 400px), min(32vw, 520px)"
+                loading="eager"
+              />
+            </h1>
             <p className="intro">We’re coming soon with lots of stories to tell!</p>
             <div lang="bn" className="bengali">
               <h2>শুভ নববর্ষ!</h2>
@@ -81,7 +89,14 @@ export default function Home() {
             ))}
           </nav>
         </div>
-        <span className="footer-love">Made with <span aria-label="love">♥</span> in Bangladesh.</span>
+        <span className="footer-love">
+          Made with{" "}
+          <svg width="17" height="10.2" viewBox="0 0 20 12" aria-hidden="true">
+            <rect width="20" height="12" fill="#006a4e" />
+            <circle cx="9" cy="6" r="4" fill="#f42a41" />
+          </svg>{" "}
+          <span aria-label="love">♥</span> in Bangladesh.
+        </span>
         <small>© 2027 Kichir Michir</small>
       </footer>
     </div>
