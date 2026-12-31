@@ -3,6 +3,10 @@ import greeting from "./happy-new-year.png";
 import LiveFireworks from "./LiveFireworks";
 import LetterColors from "./LetterColors";
 
+// Tiny inline placeholder so the hero paints instantly on slow networks.
+const HERO_PLACEHOLDER =
+  "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBACdASoYAA4APzmGulQvKSWjMAgB4CcJbACdMoAKRq9Pvx7qpbMgWxqFEQAA/vkP12WxiGUpgHdcTku7JsXwiruK56hrWSN/2zsz5DuzDJvouZs9mLCHgVzDZpKA5lQzRsBhSZ2HJKQSrkk8epMDqFpTzMfYAAA=";
+
 const socials = [
   { name: "YouTube", className: "youtube", url: "https://www.youtube.com/@Kichir.Michir-c8d" },
   { name: "Instagram", className: "instagram", url: "https://www.instagram.com/kichirmichir__/" },
@@ -49,9 +53,21 @@ export default function Home() {
       </header>
       <main className="hero" aria-labelledby="hero-title">
         <div className="world" aria-hidden="true">
+          {/* Preload the hero image for the current viewport so it starts fetching immediately. */}
+          <link rel="preload" as="image" href="/new-year-mobile.webp" media="(max-width: 760px)" fetchPriority="high" />
+          <link rel="preload" as="image" href="/new-year.webp" media="(min-width: 761px)" fetchPriority="high" />
           <picture className="hero-picture">
-            <source media="(max-width: 760px)" srcSet="/new-year-mobile.webp" />
-            <img src="/new-year.webp" alt="" fetchPriority="high" className="hero-image" />
+            <source media="(max-width: 760px)" srcSet="/new-year-mobile.webp" width={880} height={941} />
+            <img
+              src="/new-year.webp"
+              alt=""
+              width={1672}
+              height={941}
+              fetchPriority="high"
+              decoding="async"
+              className="hero-image"
+              style={{ backgroundImage: `url("${HERO_PLACEHOLDER}")` }}
+            />
           </picture>
           <div className="atmosphere"/>
           <div className="sky"><LiveFireworks /></div>
