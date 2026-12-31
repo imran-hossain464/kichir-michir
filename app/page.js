@@ -1,6 +1,7 @@
 import Image from "next/image";
 import greeting from "./happy-new-year.png";
 import LiveFireworks from "./LiveFireworks";
+import LetterColors from "./LetterColors";
 
 const socials = [
   { name: "YouTube", className: "youtube", url: "https://www.youtube.com/@Kichir.Michir-c8d" },
@@ -57,7 +58,6 @@ export default function Home() {
         </div>
         <div className="hero-inner">
           <div className="hero-copy">
-            <div className="opening"><span className="opening-star" aria-hidden="true">✦</span> COMING SOON · 2027 <span className="opening-line" aria-hidden="true"/></div>
             <h1 id="hero-title">
               <Image
                 src={greeting}
@@ -65,6 +65,7 @@ export default function Home() {
                 sizes="(max-width: 980px) min(88vw, 400px), min(32vw, 520px)"
                 loading="eager"
               />
+              <LetterColors src={greeting.src} />
             </h1>
             <p className="intro">We’re coming soon with lots of stories to tell!</p>
             <div lang="bn" className="bengali">

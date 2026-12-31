@@ -44,31 +44,11 @@ button:disabled{opacity:.55;cursor:default;transform:none}
 .live-fireworks{display:block;width:100%;height:100%;pointer-events:none}
 .hero-inner{width:100%;padding:146px var(--inset) 62px;position:relative}
 .hero-copy{width:min(100%,660px);max-width:51%;position:relative}
-.opening{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.19em;margin:0 0 22px}
-.opening-star{font-size:26px;line-height:1;color:#ffdb9b;text-shadow:0 0 20px #f8b85a70}
-.opening-line{height:1px;background:#e5c28c66;width:55px}
-#hero-title{width:min(100%,32vw,520px);margin:0}
-#hero-title img{display:block;width:100%;height:auto}
-@media (prefers-reduced-motion:no-preference){
- #hero-title{animation:logo-float 3.2s ease-in-out infinite}
- #hero-title img{
-  transform-origin:45% 85%;
-  animation:logo-breeze 5.6s ease-in-out infinite;
- }
- .site:has(#pause-motion:checked) #hero-title,
- .site:has(#pause-motion:checked) #hero-title img{animation-play-state:paused}
-}
-@keyframes logo-float{
- 0%,100%{transform:translateY(0)}
- 50%{transform:translateY(-3%)}
-}
-@keyframes logo-breeze{
- 0%,100%{transform:perspective(900px) rotateY(-3deg) rotate(-1.4deg) skewX(2deg)}
- 30%{transform:perspective(900px) rotateY(4deg) rotate(1.8deg) skewX(-3deg)}
- 52%{transform:perspective(900px) rotateY(-1deg) rotate(-.7deg) skewX(1deg)}
- 70%{transform:perspective(900px) rotateY(2deg) rotate(.9deg) skewX(-1.5deg)}
-}
-.intro{text-shadow:0 2px 12px #12112390;font-size:clamp(19px,1.9vw,27px);line-height:1.36;font-weight:700;max-width:415px;color:#f2e6d8;margin:18px 0 26px;letter-spacing:-.018em}
+#hero-title{position:relative;left:-12px;isolation:isolate;width:min(100%,32vw,520px);margin:0}
+#hero-title img{display:block;width:100%;height:auto;filter:grayscale(1) brightness(.9) contrast(1.15)}
+.letter-colors{position:absolute;inset:0;width:100%;height:100%;mask-size:100% 100%;mix-blend-mode:color;pointer-events:none}
+.letter-colors path{transition:fill .15s ease-out}
+.intro{text-shadow:0 2px 12px #12112390;font-size:clamp(21px,2.1vw,30px);line-height:1.36;font-weight:700;max-width:455px;color:#f2e6d8;margin:18px 0 26px;letter-spacing:-.018em}
 .bengali{position:relative;border-left:2px solid #edb9838a;padding:0 0 0 17px;margin:0 0 31px;max-width:420px}
 .bengali h2{font-size:clamp(23px,2.1vw,31px);line-height:1.5;letter-spacing:0;margin:0;color:#55baff;font-weight:700}
 .bengali p{font-size:clamp(14px,1.25vw,17px);color:#e7deee;line-height:1.85;margin:3px 0 0}
@@ -124,11 +104,8 @@ button:disabled{opacity:.55;cursor:default;transform:none}
  .hero{align-items:flex-start;display:block;min-height:0;background:#17182c}
  .hero-inner{padding:119px var(--inset) 0;text-align:center}
  .hero-copy{width:100%;max-width:520px;margin:0 auto}
- .opening{justify-content:center;margin-bottom:13px;font-size:11px}
- .opening-star{font-size:20px}
- .opening-line{width:25px}
- #hero-title{width:min(100%,88vw,400px);margin-inline:auto}
- .intro{font-size:19px;max-width:340px;margin:14px auto 20px}
+ #hero-title{left:-6px;width:min(100%,88vw,400px);margin-inline:auto}
+ .intro{font-size:21px;max-width:375px;margin:14px auto 20px}
  .bengali{border:0;padding:0;margin:0 auto 22px;max-width:355px}
  .bengali h2{font-size:24px;line-height:1.4}
  .bengali p{font-size:14px;line-height:1.7;margin-top:4px}
