@@ -22,12 +22,12 @@ function SocialIcon({ type }) {
 
 function MotionControl() {
   return (
-    <label className="motion-control" title="Pause or resume fireworks">
-      <input id="pause-motion" type="checkbox" aria-label="Pause fireworks" />
+    <label className="motion-control" title="Pause or resume fireworks and logo animation">
+      <input id="pause-motion" type="checkbox" aria-label="Pause animations" />
       <span className="motion-icon" aria-hidden="true" />
       <span className="motion-label" aria-hidden="true">
-        <span className="motion-running">Pause fireworks</span>
-        <span className="motion-paused">Play fireworks</span>
+        <span className="motion-running">Pause animations</span>
+        <span className="motion-paused">Play animations</span>
       </span>
     </label>
   );
