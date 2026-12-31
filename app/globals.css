@@ -48,7 +48,7 @@ button:disabled{opacity:.55;cursor:default;transform:none}
 #hero-title img{display:block;width:100%;height:auto;filter:grayscale(1) brightness(.9) contrast(1.15)}
 .letter-colors{position:absolute;inset:0;width:100%;height:100%;mask-size:100% 100%;mix-blend-mode:color;pointer-events:none}
 .letter-colors path{transition:fill .15s ease-out}
-.intro{text-shadow:0 2px 12px #12112390;font-size:clamp(21px,2.1vw,30px);line-height:1.36;font-weight:700;max-width:455px;color:#f2e6d8;margin:18px 0 26px;letter-spacing:-.018em}
+.intro{text-shadow:0 2px 12px #12112390;font-size:clamp(21px,2.1vw,30px);line-height:1.36;font-weight:700;white-space:nowrap;color:#f2e6d8;margin:18px 0 26px;letter-spacing:-.018em}
 .bengali{position:relative;border-left:2px solid #edb9838a;padding:0 0 0 17px;margin:0 0 31px;max-width:420px}
 .bengali h2{font-size:clamp(23px,2.1vw,31px);line-height:1.5;letter-spacing:0;margin:0;color:#55baff;font-weight:700}
 .bengali p{font-size:clamp(14px,1.25vw,17px);color:#e7deee;line-height:1.85;margin:3px 0 0}
@@ -105,7 +105,7 @@ button:disabled{opacity:.55;cursor:default;transform:none}
  .hero-inner{padding:119px var(--inset) 0;text-align:center}
  .hero-copy{width:100%;max-width:520px;margin:0 auto}
  #hero-title{left:-6px;width:min(100%,88vw,400px);margin-inline:auto}
- .intro{font-size:21px;max-width:375px;margin:14px auto 20px}
+ .intro{font-size:min(21px,4.7vw);margin:14px auto 20px}
  .bengali{border:0;padding:0;margin:0 auto 22px;max-width:355px}
  .bengali h2{font-size:24px;line-height:1.4}
  .bengali p{font-size:14px;line-height:1.7;margin-top:4px}

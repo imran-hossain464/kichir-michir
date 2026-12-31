@@ -8,7 +8,7 @@ export const metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   openGraph: {
     title: "Kichir Michir – Coming Soon",
-    description: "Happy New Year 2027! We're coming soon with lots of stories to tell.",
+    description: "Happy New Year 2027! We’re coming soon with lots of stories.",
     ...(siteUrl ? { images: ["/new-year.webp"] } : {})
   }
 };
